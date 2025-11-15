@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Update</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body class="container-fluid bg-danger  col-12 shadow ">
+    <h1 class="text-center  mt-5 text-white">
+        UPDATE YOUR FAVORITE ITEMS
+    </h1>
+    <div class="form-group card  mx-auto col-6 p-5  bg-light">
+        <label for="" class="mb-3 text-danger ">PRODUCT NAME</label>
+        <input type="text" id="productName" class="form-control mb-3">
+
+        <label for="" class="mb-3   text-danger">PRODUCT PRICE</label>
+        <input type="number" id="productPrice" class="form-control mb-3">
+
+
+        <label for="" class="mb-3 text-danger">PRODUCT QUANTITY</label>
+        <input type="number" id="productQuantity" class="form-control mb-3">
+        <button class="btn btn-outline-secondary  text-danger  p-2 mt-4" onclick="addToCart()"> Add To Cart</button>
+    </div>
+
+
+    <div id="message"
+        class="card d-flex flex-wrap justify-content-center  mt-5   align-items-center  flex-row bg-secondary"
+        style="row-gap: 20px; column-gap: 30px;">
+
+    </div>
+</body>
+<script src="script.js"></script>
+
+</html>
